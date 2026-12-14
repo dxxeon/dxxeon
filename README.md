@@ -1,6 +1,8 @@
-## Hi there 👋
+**👋 Hi, I'm Dayeon**
 
-### tech stack
+---
+
+**tech stack**
 
 
 <p>
